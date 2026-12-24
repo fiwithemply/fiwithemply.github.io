@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影视制片课程_实战训练_影视制片人培训</title>
+<meta name="description" content="影视制片课程聚焦项目立项、预算统筹、拍摄管理、资金回收与发行谈判，以项目实战与导师点评帮助学员成长为独当一面的制片人。">
+<meta name="keywords" content="影视制片课程,影视制片人培训,影视制片实战课程">
+<link rel="canonical" href="https://www.filmmaking-course.example/">
+<meta property="og:title" content="影视制片课程_实战训练_影视制片人培训">
+<meta property="og:description" content="影视制片课程聚焦项目立项、预算统筹、拍摄管理、资金回收与发行谈判，以项目实战与导师点评帮助学员成长为独当一面的制片人。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#0f6f6b;
+    --brand-deep:#0a4f4c;
+    --brand-soft:#e3f2f0;
+    --accent:#e0822a;
+    --accent-soft:#fdf1e3;
+    --ink:#16302f;
+    --ink-soft:#4b6564;
+    --line:#d5e4e2;
+    --bg:#f5faf9;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 26px rgba(15,111,107,.10);
+    --shadow-lg:0 18px 44px rgba(10,79,76,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:4px;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+  h2{font-size:clamp(1.5rem,2.6vw,2.1rem);}
+  h3{font-size:clamp(1.1rem,1.6vw,1.3rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+  /* Header */
+  header.site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(245,250,249,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.3rem;font-weight:800;color:var(--brand-deep);
+    display:flex;align-items:center;gap:.5rem;letter-spacing:.02em;
+  }
+  .logo span.dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;}
+  .nav-toggle{
+    display:none;background:var(--white);border:1px solid var(--line);
+    color:var(--brand-deep);font-size:.95rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+  }
+  nav.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+  nav.main-nav a{
+    color:var(--ink);font-weight:600;font-size:.96rem;padding:.3rem 0;
+    border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-color:var(--accent);text-decoration:none;}
+
+  /* Hero */
+  .hero{
+    position:relative;color:#f2fbfa;overflow:hidden;
+    background:linear-gradient(120deg,#0a4f4c 0%,#0f6f6b 55%,#12857f 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(224,130,42,.34),transparent 46%),
+               radial-gradient(circle at 12% 88%,rgba(255,255,255,.16),transparent 42%);
+  }
+  .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0;}
+  .hero h1{font-size:clamp(1.9rem,4.2vw,3rem);color:#fff;margin-bottom:.7rem;}
+  .hero .eyebrow{
+    display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+    padding:.25rem .9rem;border-radius:999px;font-size:.86rem;letter-spacing:.08em;margin-bottom:1rem;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#dff2f0;max-width:34em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem;}
+  .btn{
+    display:inline-block;padding:.78rem 1.6rem;border-radius:999px;font-weight:700;
+    border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;font-size:.98rem;
+  }
+  .btn-primary{background:var(--accent);color:#2b1500;box-shadow:0 10px 24px rgba(224,130,42,.35);}
+  .btn-primary:hover{transform:translateY(-2px);background:#eb9138;text-decoration:none;}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;}
+  .hero-stats div strong{display:block;font-size:1.6rem;color:#ffd9ae;line-height:1.2;}
+  .hero-stats div span{font-size:.86rem;color:#cbe6e3;}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);
+    border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+  }
+  .hero-card table{width:100%;border-collapse:collapse;font-size:.92rem;}
+  .hero-card th,.hero-card td{text-align:left;padding:.5rem .3rem;border-bottom:1px dashed rgba(255,255,255,.24);color:#eaf7f5;}
+  .hero-card th{width:42%;color:#ffd9ae;font-weight:600;}
+  .hero-card tr:last-child th,.hero-card tr:last-child td{border-bottom:none;}
+
+  /* Sections */
+  section{padding:clamp(2.6rem,5vw,4rem) 0;}
+  .section-head{max-width:58em;margin-bottom:2rem;}
+  .section-head p{color:var(--ink-soft);}
+  .tag{
+    display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand-deep);
+    background:var(--brand-soft);padding:.22rem .8rem;border-radius:999px;letter-spacing:.06em;margin-bottom:.7rem;
+  }
+  .alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  /* Pillars grid */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .pillar{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .pillar:hover,.pillar:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand);}
+  .pillar h3{color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;}
+  .pillar .num{
+    font-size:.8rem;background:var(--accent-soft);color:#8a4b07;border-radius:8px;padding:.1rem .5rem;font-weight:800;
+  }
+  .pillar p{color:var(--ink-soft);font-size:.95rem;margin:0;}
+
+  /* Course filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.5rem;}
+  .chip{
+    border:1px solid var(--line);background:var(--white);color:var(--ink);
+    padding:.45rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--line);
+    border-radius:999px;padding:.35rem .9rem;margin-left:auto;
+  }
+  .search-box input{border:none;outline:none;background:transparent;font-size:.92rem;color:var(--ink);min-width:12rem;}
+  .search-box input::placeholder{color:#8fa5a4;}
+  .result-note{font-size:.88rem;color:var(--ink-soft);margin-bottom:1rem;}
+  .courses{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .course{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  }
+  .course:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+  .course img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .course-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+  .course-body h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.4rem;}
+  .course-meta{font-size:.82rem;color:var(--ink-soft);margin-bottom:.6rem;letter-spacing:.02em;}
+  .course-desc{font-size:.93rem;color:var(--ink-soft);flex:1;}
+  .course-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;gap:.6rem;}
+  .price{color:var(--accent);font-weight:800;}
+  .fav{
+    border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);border-radius:999px;
+    padding:.32rem .85rem;font-size:.82rem;cursor:pointer;transition:all .2s;
+  }
+  .fav[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a4b07;font-weight:700;}
+  .empty{grid-column:1/-1;padding:2rem;text-align:center;color:var(--ink-soft);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);}
+
+  /* Timeline / schedule */
+  .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;}
+  .step{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+    position:relative;transition:box-shadow .25s,transform .25s;
+  }
+  .step:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+  .step b{display:block;font-size:.82rem;color:var(--accent);letter-spacing:.08em;margin-bottom:.35rem;}
+  .step h3{font-size:1.02rem;margin-bottom:.35rem;}
+  .step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+  /* Testimonials + likes */
+  .voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .voice{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+    display:flex;flex-direction:column;gap:.9rem;
+  }
+  .voice p{font-size:.94rem;color:var(--ink);margin:0;}
+  .voice .who{display:flex;align-items:center;gap:.7rem;}
+  .voice .who img{width:46px;height:46px;border-radius:50%;object-fit:cover;}
+  .voice .who span{font-size:.86rem;color:var(--ink-soft);display:block;}
+  .voice .who strong{font-size:.94rem;}
+  .like-row{display:flex;align-items:center;gap:.6rem;margin-top:auto;}
+  .like-btn{
+    border:1px solid var(--line);background:var(--bg);color:var(--brand-deep);border-radius:999px;
+    padding:.3rem .85rem;font-size:.85rem;cursor:pointer;transition:all .2s;
+  }
+  .like-btn:hover{border-color:var(--brand);}
+  .like-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+  /* FAQ */
+  .faq{display:grid;gap:.8rem;max-width:900px;}
+  .faq details{
+    background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.1rem 1.1rem;
+    transition:border-color .2s;
+  }
+  .faq details[open]{border-color:var(--brand);box-shadow:var(--shadow);}
+  .faq summary{
+    cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";color:var(--accent);font-weight:800;font-size:1.2rem;line-height:1;}
+  .faq details[open] summary::after{content:"–";}
+  .faq details p{color:var(--ink-soft);font-size:.94rem;padding-bottom:.9rem;margin:0;}
+
+  /* CTA band */
+  .cta-band{background:linear-gradient(120deg,#0a4f4c,#12857f);color:#eefaf8;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.6rem);}
+  .cta-band h2{color:#fff;margin-bottom:.5rem;}
+  .cta-band p{color:#cfeae7;max-width:46em;}
+  .cta-flex{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem;}
+  .cta-tools{display:flex;flex-wrap:wrap;gap:.7rem;}
+
+  /* Footer */
+  footer.site-footer{background:#0a3b38;color:#c7e2df;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  footer p,footer li{font-size:.9rem;color:#b6d3d0;}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+  footer a{color:#d7ecea;}
+  footer a:hover{color:#fff;}
+  .copy{margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);font-size:.84rem;color:#93b7b4;text-align:center;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:#0a4f4c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;box-shadow:var(--shadow-lg);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Back to top */
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand-deep);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);background:var(--brand);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+    .pillars,.courses,.voices{grid-template-columns:repeat(2,1fr);}
+    .timeline{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav.main-nav{display:none;width:100%;}
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;gap:.6rem;padding:.8rem 0;}
+    .bar{flex-wrap:wrap;}
+    .pillars,.courses,.voices,.timeline{grid-template-columns:1fr;}
+    .search-box{margin-left:0;width:100%;}
+    .search-box input{width:100%;min-width:0;}
+    .hero-stats{gap:1.2rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .cta-flex{flex-direction:column;align-items:flex-start;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="影视制片课程 首页"><span class="dot" aria-hidden="true"></span>影视制片课程</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="main-nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#pillars">课程体系</a></li>
+        <li><a href="#courses">在售班型</a></li>
+        <li><a href="#schedule">学习节奏</a></li>
+        <li><a href="#voices">学员声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#apply">报名咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">0 到 1 项目驱动 · 线上线下混合</span>
+        <h1 id="hero-title">影视制片课程：从剧本评估到成片交付的完整制片训练</h1>
+        <p class="lead">影视制片课程围绕立项、预算、拍摄管理、资金回收与发行谈判五大环节展开，用真实项目推演替代空谈理论。学员在导师陪跑下完成一份可以拿到投资方桌上的制片方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看在售班型</a>
+          <a class="btn btn-ghost" href="#schedule">了解学习节奏</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>小时项目陪跑</span></div>
+          <div><strong>46</strong><span>份制片方案产出</span></div>
+          <div><strong>9</strong><span>位一线制片导师</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="课程速览">
+        <table>
+          <caption class="sr-only">影视制片课程基本信息</caption>
+          <tbody>
+            <tr><th>适合人群</th><td>制片助理、导演助理、影视创业者</td></tr>
+            <tr><th>授课方式</th><td>线上直播 + 线下片场实操</td></tr>
+            <tr><th>课程周期</th><td>10 周，每周 6 课时</td></tr>
+            <tr><th>核心产出</th><td>预算表、通告单、资金计划书</td></tr>
+            <tr><th>结业支持</th><td>项目路演与发行资源对接</td></tr>
+          </tbody>
+        </table>
+      </aside>
+    </div>
+  </section>
+
+  <section id="pillars" aria-labelledby="pillars-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">课程体系</span>
+        <h2 id="pillars-title">影视制片课程的六大核心模块</h2>
+        <p>一套成熟的影视制片课程，必须让学员同时具备内容判断力与财务统筹能力。以下六个模块按项目推进顺序排列，前后衔接、层层递进。</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <h3><span class="num">01</span>立项与内容评估</h3>
+          <p>从题材、赛道与受众三个维度拆解剧本可行性，练习撰写项目阐述与一句话卖点，学会用市场数据校验创作冲动。</p>
+        </article>
+        <article class="pillar">
+          <h3><span class="num">02</span>预算与成本控制</h3>
+          <p>逐条搭建线下预算模板，理解制片主任的成本颗粒度，掌握拍摄天数的测算逻辑与超支预警机制。</p>
+        </article>
+        <article class="pillar">
+          <h3><span class="num">03</span>资金与融资结构</h3>
+          <p>梳理主投、跟投、平台定制与政策扶持的组合方式，练习资金监管账户设计与回款节点谈判的基本语言。</p>
+        </article>
+        <article class="pillar">
+          <h3><span class="num">04</span>拍摄现场管理</h3>
+          <p>通告单编排、部门协同、突发状况预案，课程安排两天实景片场跟拍，让学员在真实节奏里练手。</p>
+        </article>
+        <article class="pillar">
+          <h3><span class="num">05</span>后期与交付</h3>
+          <p>理解剪辑、调色、声音等后期环节的周期与报价，明确技术审查与成片交付的规范文件清单。</p>
+        </article>
+        <article class="pillar">
+          <h3><span class="num">06</span>发行与回收</h3>
+          <p>院线、长视频平台、电视与海外发行的窗口逻辑，以及分账协议中容易踩坑的条款逐条讲解。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" class="alt" aria-labelledby="courses-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">在售班型</span>
+        <h2 id="courses-title">选择与你当前阶段匹配的影视制片课程</h2>
+        <p>不同阶段的从业者对影视制片课程的需求并不相同。你可以按方向筛选，或直接搜索关键词快速定位班型，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="课程筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部班型</button>
+        <button class="chip" type="button" data-filter="founded" aria-pressed="false">零基础入门</button>
+        <button class="chip" type="button" data-filter="short" aria-pressed="false">短片实战</button>
+        <button class="chip" type="button" data-filter="series" aria-pressed="false">剧集与网剧</button>
+        <button class="chip" type="button" data-filter="finance" aria-pressed="false">投融资专题</button>
+        <label class="search-box">
+          <span class="sr-only">搜索课程</span>
+          <input type="search" id="courseSearch" placeholder="搜索：预算 / 发行 / 片场" autocomplete="off">
+        </label>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前展示全部 6 个班型。</p>
+
+      <div class="courses" id="courseGrid">
+        <article class="course" data-tags="founded">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=60" alt="学员在暗场教室观看影片片段并记录笔记" loading="lazy">
+          <div class="course-body">
+            <h3>零基础影视制片课程</h3>
+            <p class="course-meta">10 周 · 60 课时 · 线上直播</p>
+            <p class="course-desc">面向转行与在校生，从行业分工讲起，完成第一份预算表与片场通告单。</p>
+            <div class="course-foot">
+              <span class="price">¥4,800</span>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="short">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="短片拍摄现场导演与摄影机在取景" loading="lazy">
+          <div class="course-body">
+            <h3>短片实战制片课程</h3>
+            <p class="course-meta">8 周 · 结业短片署名</p>
+            <p class="course-desc">以一部 8 分钟短片为载体，完整跑通立项、融资、拍摄与后期交付流程。</p>
+            <div class="course-foot">
+              <span class="price">¥6,600</span>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="series">
+          <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?auto=format&fit=crop&w=800&q=60" alt="剧集拍摄现场灯光与摄影设备布置" loading="lazy">
+          <div class="course-body">
+            <h3>剧集制片管理课程</h3>
+            <p class="course-meta">12 周 · 剧集通告与成本</p>
+            <p class="course-desc">聚焦 12 集以上剧集的排期、跨组调度与集成本核算，附真实项目台账案例。</p>
+            <div class="course-foot">
+              <span class="price">¥9,200</span>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="finance">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=60" alt="桌面上摊开的预算表与计算工具" loading="lazy">
+          <div class="course-body">
+            <h3>影视投融资专题课程</h3>
+            <p class="course-meta">6 周 · 条款与分账</p>
+            <p class="course-desc">深挖资金结构设计与分账协议条款，导师逐份点评学员的投资计划书。</p>
+            <div class="course-foot">
+              <span class="price">¥7,900</span>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="short founded">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="影院放映厅银幕与观众席视角" loading="lazy">
+          <div class="course-body">
+            <h3>片场跟组实训营</h3>
+            <p class="course-meta">4 周 · 线下片场</p>
+            <p class="course-desc">两天实景跟组，从场记、制片助理到生活制片轮岗，体验真实拍摄节奏。</p>
+            <div class="course-foot">
+              <span class="price">¥5,200</span>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="course" data-tags="series finance">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="剪辑室内多屏监视器与调色工作台" loading="lazy">
+          <div class="course-body">
+            <h3>后期与交付全流程课程</h3>
+            <p class="course-meta">6 周 · 后期统筹</p>
+            <p class="course-desc">从剪辑排期到成片交付规范，理解技术审查与多版本物料的管理方法。</p>
+            <div class="course-foot">
+              <span class="price">¥5,800</span>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">学习节奏</span>
+        <h2 id="schedule-title">四个阶段，把影视制片课程拆成可执行的任务</h2>
+        <p>课程进度按项目真实时间线推进，每个阶段都设有导师点评环节，确保学员的产出经得起投资方追问。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <b>第 1–2 周</b>
+          <h3>建立制片语言</h3>
+          <p>熟悉行业分工与项目流程，完成第一次剧本评估作业，学会看懂过往项目的预算结构。</p>
+        </article>
+        <article class="step">
+          <b>第 3–5 周</b>
+          <h3>方案与预算</h3>
+          <p>形成完整制片方案，包括项目阐述、预算表与拍摄周期表，接受导师逐项质询。</p>
+        </article>
+        <article class="step">
+          <b>第 6–8 周</b>
+          <h3>现场与协作</h3>
+          <p>通告单实战与部门协同演练，线下跟组期间完成现场问题记录与复盘。</p>
+        </article>
+        <article class="step">
+          <b>第 9–10 周</b>
+          <h3>交付与路演</h3>
+          <p>模拟投资方路演，完善发行与回款计划，结业时获得可继续使用的制片工具包。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">学员声音</span>
+        <h2 id="voices-title">他们从影视制片课程带走了什么</h2>
+        <p>以下反馈来自近两期结业学员。点击爱心可以看到当前点赞数量，也欢迎你为认同的分享投上一票。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <p>“预算课最实用。结业后接手第一部短片时，我第一次能对着报价单逐条压价，而不是被制片主任牵着走。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="学员林致远正面头像" loading="lazy">
+            <div><strong>林致远</strong><span>短片制片人 · 从业 3 年</span></div>
+          </div>
+          <div class="like-row"><button class="like-btn" type="button" aria-pressed="false" data-likes="86">♡ 86</button></div>
+        </article>
+        <article class="voice">
+          <p>“导师在路演环节的追问非常尖锐，但正是那些问题，让我回到项目里补上了最薄弱的资金监管环节。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=60" alt="学员苏婉清正面头像" loading="lazy">
+            <div><strong>苏婉清</strong><span>剧集统筹 · 从业 5 年</span></div>
+          </div>
+          <div class="like-row"><button class="like-btn" type="button" aria-pressed="false" data-likes="124">♡ 124</button></div>
+        </article>
+        <article class="voice">
+          <p>“跟组营两天就改变了我的工作习惯。通告单的每一栏为什么这样排，我终于是真正想明白了。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=60" alt="学员何知远正面头像" loading="lazy">
+            <div><strong>何知远</strong><span>制片助理 · 转行第二年</span></div>
+          </div>
+          <div class="like-row"><button class="like-btn" type="button" aria-pressed="false" data-likes="63">♡ 63</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于影视制片课程，你可能想先问清楚的事</h2>
+        <p>以下问题按报名咨询中出现频率整理，点击任意一条即可展开查看完整说明。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>没有制片经验可以报名影视制片课程吗？</summary>
+          <p>可以。零基础入门班不设从业年限门槛，只要对影视项目完整流程有真实兴趣即可。课程会补齐行业分工、常用术语与基础预算逻辑，再逐步上升到项目实战。</p>
+        </details>
+        <details>
+          <summary>影视制片课程需要脱产学习吗？</summary>
+          <p>线上直播部分安排在晚间与周末，不影响正常工作。仅片场跟组营包含两天线下实操，需提前预留时间，具体排期会在开课前一个月告知。</p>
+        </details>
+        <details>
+          <summary>结业后能获得哪些可用的材料？</summary>
+          <p>学员会带走一套制片工具包，包含标准化预算模板、通告单样例、项目阐述结构范本与分账条款要点清单，同时保留本人完成的制片方案与导师点评记录。</p>
+        </details>
+        <details>
+          <summary>课程会安排真实项目对接吗？</summary>
+          <p>结业路演会邀请合作制作公司代表到场。表现突出的学员可获得跟组或项目助理的机会，但我们会如实说明，对接机会取决于项目实际需求。</p>
+        </details>
+        <details>
+          <summary>可以分期付款或开具发票吗？</summary>
+          <p>支持分期付款，也支持对公转账。企业集体报名可开具增值税发票，需在报名时提供完整开票信息，财务将在开课后统一处理。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply" aria-labelledby="apply-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div class="cta-flex">
+          <div>
+            <h2 id="apply-title">让下一部作品的制片计划，从这门影视制片课程开始</h2>
+            <p>留下联系方式，班主任会在一个工作日内回电，帮你判断当前阶段最适合的班型与开课时间。也可以直接把本页分享给同样关注制片的同行。</p>
+          </div>
+          <div class="cta-tools">
+            <button class="btn btn-primary" type="button" id="consultBtn">立即咨询</button>
+            <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>影视制片课程</h3>
+        <p>专注制片人职业成长的项目制学习平台，课程覆盖立项评估、预算统筹、片场管理与发行回收，帮助从业者把想法落成可执行的制片方案。</p>
+      </div>
+      <div>
+        <h3>课程导航</h3>
+        <ul>
+          <li><a href="#pillars">课程体系</a></li>
+          <li><a href="#courses">在售班型</a></li>
+          <li><a href="#schedule">学习节奏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学习支持</h3>
+        <ul>
+          <li><a href="#voices">学员反馈</a></li>
+          <li><a href="#apply">报名咨询</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>咨询电话：400-023-7618</li>
+          <li>邮箱：admission@studio-example.cn</li>
+          <li>办公地址：东湖创意园区 7 号楼 3 层</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 影视制片课程 · 影视制片人培训 · 本站内容仅用于课程介绍与学习咨询</p>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainnav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '关闭' : '菜单';
+    });
+    nav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 课程筛选 + 搜索前端过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('courseSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .course'));
+  var note = document.getElementById('resultNote');
+  var grid = document.getElementById('courseGrid');
+  var activeFilter = 'all';
+  var emptyEl = null;
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchText = q === '' || text.indexOf(q) !== -1;
+      var visible = matchTag && matchText;
+      card.style.display = visible ? '' : 'none';
+      if (visible) shown++;
+    });
+    if (shown === 0) {
+      if (!emptyEl) {
+        emptyEl = document.createElement('p');
+        emptyEl.className = 'empty';
+        emptyEl.textContent = '没有找到匹配的班型，试着换个关键词，或点击“全部班型”查看完整列表。';
+        grid.appendChild(emptyEl);
+      }
+    } else if (emptyEl) {
+      emptyEl.remove();
+      emptyEl = null;
+    }
+    note.textContent = (activeFilter === 'all' && q === '')
+      ? '当前展示全部 ' + shown + ' 个班型。'
+      : '筛选结果：共 ' + shown + ' 个匹配班型。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+    });
+  }
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10) || 0;
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var next = on ? base : base + 1;
+      btn.dataset.likes = next;
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = (on ? '♡ ' : '♥ ') + next;
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，快去分享给同行吧');
+        }).catch(function(){
+          fallbackCopy(url);
+        });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'absolute';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制，快去分享给同行吧'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    ta.remove();
+  }
+
+  /* 咨询弹窗 */
+  var consultBtn = document.getElementById('consultBtn');
+  if (consultBtn) {
+    consultBtn.addEventListener('click', function(){
+      showToast('咨询通道已开启：请拨打 400-023-7618 或发送邮件至 admission@studio-example.cn');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.filmmaking-course.example/#org",
+      "name": "影视制片课程",
+      "description": "面向影视从业者的制片人培训平台，提供立项评估、预算统筹、片场管理与发行回收等系统课程。",
+      "url": "https://www.filmmaking-course.example/",
+      "email": "admission@studio-example.cn",
+      "telephone": "400-023-7618",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "东湖创意园区 7 号楼 3 层",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.filmmaking-course.example/#website",
+      "url": "https://www.filmmaking-course.example/",
+      "name": "影视制片课程",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.filmmaking-course.example/#org" }
+    },
+    {
+      "@type": "Course",
+      "name": "零基础影视制片课程",
+      "description": "从行业分工讲起，完成第一份预算表与片场通告单的影视制片入门课程。",
+      "provider": { "@id": "https://www.filmmaking-course.example/#org" },
+      "inLanguage": "zh-CN",
+      "timeRequired": "P10W"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "没有制片经验可以报名影视制片课程吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。零基础入门班不设从业年限门槛，课程会补齐行业分工、常用术语与基础预算逻辑，再逐步上升到项目实战。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "影视制片课程需要脱产学习吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "线上直播部分安排在晚间与周末，仅片场跟组营包含两天线下实操，需提前预留时间。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
