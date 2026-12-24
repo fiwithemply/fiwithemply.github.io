@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>手机看电影网_手机看电影网免费推荐_掌上观影网高清资源</title>
+<meta name="description" content="手机看电影网专注掌上观影体验，提供手机看电影网热门片单推荐、高清流畅播放指南、离线缓存与会员权益解析，随时随地用手机看电影。">
+<meta name="keywords" content="手机看电影网,手机看电影网免费,掌上观影,手机看电影高清,手机观影推荐">
+<meta property="og:title" content="手机看电影网_掌上观影更轻松">
+<meta property="og:description" content="手机看电影网为移动端观众整理高口碑片单、播放设置技巧与会员权益说明，小屏也能看好片。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.sjkan.net/">
+<style>
+:root{
+  --primary:#2f5de3;
+  --primary-dark:#1e40aa;
+  --primary-soft:#e8eeff;
+  --accent:#ff6b4a;
+  --accent-soft:#fff0eb;
+  --ink:#1a2233;
+  --ink-2:#41506b;
+  --ink-3:#71809a;
+  --line:#dfe6f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(30,64,170,.10);
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;letter-spacing:.5px;color:var(--primary-dark)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--primary),#5b8bff);display:grid;place-items:center;color:#fff;font-size:1rem;flex:0 0 auto}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.main-nav a{display:block;padding:.55rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);transition:.2s}
+.main-nav a:hover,.main-nav a.is-active{background:var(--primary-soft);color:var(--primary-dark)}
+.nav-toggle{display:none;margin-left:auto;background:var(--primary-soft);border:0;color:var(--primary-dark);width:44px;height:44px;border-radius:12px;font-size:1.15rem}
+.header-cta{background:var(--primary);color:#fff;padding:.55rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:.2s}
+.header-cta:hover{background:var(--primary-dark);transform:translateY(-1px)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 420px at 82% -10%,#dfe8ff 0%,transparent 62%),
+  radial-gradient(700px 380px at 8% 110%,#ffeee9 0%,transparent 60%),
+  #ffffff;
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.6rem}
+.badge{display:inline-block;background:var(--primary-soft);color:var(--primary-dark);font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.75rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.22s}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(47,93,227,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.5rem;color:var(--primary-dark);line-height:1.2}
+.stat span{font-size:.83rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-card{position:absolute;left:-14px;bottom:22px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2)}
+.hero-card b{color:var(--primary-dark)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.35rem,2.9vw,1.85rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-2);margin:0;font-size:.97rem}
+.eyebrow{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--primary);text-transform:uppercase;display:block;margin-bottom:.45rem}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;margin-bottom:1.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;transition:.2s}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.is-on{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(47,93,227,.25)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem}
+.search-box input{border:0;background:transparent;font-size:.9rem;padding:.35rem 0;width:11rem;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{border:0;background:var(--primary);color:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.85rem;font-weight:600}
+.filter-tip{font-size:.86rem;color:var(--ink-3);margin:0 0 1.2rem}
+
+/* Card grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.movie-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.movie-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d6f5}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--primary-soft)}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.movie-card:hover .thumb img{transform:scale(1.06)}
+.tag{position:absolute;top:.7rem;left:.7rem;background:rgba(26,34,51,.78);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
+.movie-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.movie-body h3{margin:0;font-size:1.02rem;line-height:1.4}
+.movie-body p{margin:0;font-size:.87rem;color:var(--ink-2);flex:1}
+.meta-row{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--ink-3);flex-wrap:wrap}
+.star{color:var(--accent);font-weight:700}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.35rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.34rem .72rem;font-size:.8rem;transition:.2s}
+.icon-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:var(--primary-soft)}
+.icon-btn.is-liked{background:var(--accent-soft);border-color:#ffc7b8;color:#c9401f}
+.icon-btn.is-saved{background:var(--primary-soft);border-color:#c3d2f7;color:var(--primary-dark)}
+.icon-btn.is-saved::after{content:"已收藏"}
+.icon-btn.is-saved .label-save{display:none}
+
+/* Feature blocks */
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.45rem;transition:.25s}
+.feature:hover{border-color:#c9d6f5;box-shadow:var(--shadow)}
+.feature h3{margin:.2rem 0 .55rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.f-ico{width:40px;height:40px;border-radius:12px;background:var(--primary-soft);color:var(--primary-dark);display:grid;place-items:center;font-size:1.05rem;font-weight:800}
+
+/* Article / guide */
+.guide-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem}
+.article-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.7rem}
+.article-box h2{font-size:1.35rem;margin:0 0 .9rem}
+.article-box h3{font-size:1.02rem;margin:1.5rem 0 .5rem;color:var(--primary-dark)}
+.article-box p{font-size:.93rem;color:var(--ink-2);margin:0 0 .85rem}
+.article-box ul{margin:0 0 .9rem;padding-left:1.2rem;color:var(--ink-2);font-size:.92rem}
+.article-box li{margin-bottom:.4rem}
+.side-box{background:linear-gradient(160deg,#1f3f9e,#2f5de3);color:#fff;border-radius:var(--radius);padding:1.5rem;position:sticky;top:80px}
+.side-box h3{margin:0 0 .7rem;font-size:1.05rem}
+.side-box p{font-size:.87rem;color:#dbe4ff;margin:0 0 .9rem}
+.side-box ul{list-style:none;margin:0;padding:0;font-size:.87rem}
+.side-box li{padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.25);color:#eef2ff}
+.side-box li:last-child{border-bottom:0}
+
+/* Steps timeline */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;transition:.25s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.2rem;width:32px;height:32px;border-radius:10px;background:var(--primary);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;box-shadow:0 6px 14px rgba(47,93,227,.3)}
+.step h3{margin:1rem 0 .45rem;font-size:.98rem}
+.step p{margin:0;font-size:.86rem;color:var(--ink-2)}
+
+/* Reviews */
+.review-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;display:flex;flex-direction:column;gap:.6rem}
+.review p{margin:0;font-size:.89rem;color:var(--ink-2)}
+.who{display:flex;align-items:center;gap:.6rem;font-size:.84rem;color:var(--ink-3)}
+.who img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+.who b{color:var(--ink);font-weight:700}
+
+/* FAQ */
+.faq{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa-btn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;background:transparent;border:0;padding:1.05rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink)}
+.qa-btn::after{content:"+";font-size:1.25rem;color:var(--primary);transition:transform .25s;flex:0 0 auto}
+.qa.is-open .qa-btn::after{transform:rotate(45deg)}
+.qa-panel{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.qa.is-open .qa-panel{padding-bottom:1.1rem}
+.qa-panel p{margin:0;font-size:.89rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta-band{background:linear-gradient(120deg,#1f3f9e,#3c6cf0 60%,#5b8bff);color:#fff;border-radius:22px;padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.25rem,2.6vw,1.7rem)}
+.cta-band p{margin:0;color:#dde5ff;font-size:.94rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:flex-end}
+.cta-actions .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff}
+.cta-actions .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff}
+.cta-actions .btn-primary{background:#fff;color:var(--primary-dark);box-shadow:none}
+.cta-actions .btn-primary:hover{background:#eef2ff;color:var(--primary-dark)}
+
+/* Footer */
+.site-footer{background:#141c2e;color:#b9c4da;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr .8fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer p{font-size:.86rem;margin:0 0 .7rem;line-height:1.7}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.86rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a:hover{color:#fff}
+.f-logo{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:800;margin-bottom:.75rem}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8492ab}
+
+/* Toast & modal & top */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#141c2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.87rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(20,28,46,.55);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:95}
+.modal.is-open{display:flex}
+.modal-inner{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.modal-inner h3{margin:0 0 .7rem;font-size:1.1rem}
+.modal-inner p{font-size:.9rem;color:var(--ink-2);margin:0 0 1.1rem}
+.modal-inner .btn{width:100%;justify-content:center;border:0}
+.to-top{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;background:var(--primary);color:#fff;border:0;font-size:1.1rem;box-shadow:0 10px 24px rgba(47,93,227,.35);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark)}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .review-list{grid-template-columns:repeat(2,1fr)}
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0 3rem}
+  .guide-layout{grid-template-columns:1fr}
+  .side-box{position:static}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1.1rem 1rem;box-shadow:0 12px 24px rgba(30,64,170,.10)}
+  .main-nav.is-open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .header-cta{display:none}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .filter-bar{gap:.5rem}
+  .grid-3,.grid-4,.feature-grid,.review-list,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .hero-card{position:static;margin-top:.9rem;display:inline-block}
+  .article-box{padding:1.2rem 1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.7rem 1.2rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"手机看电影网",
+  "alternateName":"掌上观影网",
+  "url":"https://www.sjkan.net/",
+  "description":"手机看电影网专注移动端观影，提供片单推荐、播放设置技巧与会员权益解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"手机看电影网",
+    "logo":"https://www.sjkan.net/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.sjkan.net/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="手机看电影网 首页">
+      <span class="logo-mark" aria-hidden="true">▶</span>
+      <span>手机看电影网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#films">热门片单</a></li>
+        <li><a href="#features">观影体验</a></li>
+        <li><a href="#guide">操作指南</a></li>
+        <li><a href="#steps">上手流程</a></li>
+        <li><a href="#reviews">口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#films">进入片单</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">掌上观影 · 移动端专题</span>
+        <h1>手机看电影网：把影院装进<em>你的口袋</em></h1>
+        <p class="lead">地铁上、通勤途中、午休十分钟，一块小小的屏幕也值得被认真对待。手机看电影网围绕移动端观影场景，整理高口碑片单、解析清晰度与码率选择、拆解会员与离线缓存规则，帮助你把零碎时间改成充电时间。这里不堆砌入口，只讲清怎么在手机上看得舒服、看得长久。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览本期片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6大</b><span>细分片单分类</span></div>
+          <div class="stat"><b>120+</b><span>移动端画质建议</span></div>
+          <div class="stat"><b>16:9</b><span>小屏适配标准</span></div>
+          <div class="stat"><b>0流量</b><span>离线缓存方案</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="用户在手机上看电影，手持设备显示影片画面" loading="eager" width="900" height="600">
+        <div class="hero-card">小屏观影推荐码率 <b>3～5 Mbps</b>，清晰与省流兼顾。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Films -->
+  <section id="films">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">本期片单</span>
+        <h2>手机看电影网本期热门片单</h2>
+        <p>按类型和观影场景挑选，全部面向手机端小屏观看做了节奏与画质说明。点击标签筛选，或用搜索框按片名、导演、关键词快速定位。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单标签筛选">
+        <button class="chip is-on" data-filter="all">全部</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="治愈">治愈</button>
+        <button class="chip" data-filter="动作">动作</button>
+        <button class="chip" data-filter="纪录">纪录片</button>
+        <button class="chip" data-filter="动画">动画</button>
+        <div class="search-box">
+          <input type="search" id="filmSearch" placeholder="搜索片名、导演或类型" aria-label="搜索片单">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+      <p class="filter-tip" id="filterTip" aria-live="polite">当前显示全部片单，共 6 部。</p>
+
+      <div class="grid grid-3" id="filmGrid">
+
+        <article class="movie-card" data-tags="悬疑" data-title="雾港回声 悬疑 刘知远" data-text="雾港回声 悬疑 刘知远 滨海小城">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="悬疑电影《雾港回声》海报视觉：夜色中的港口灯塔" loading="lazy" width="700" height="440">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="movie-body">
+            <h3>雾港回声</h3>
+            <p>滨海小城的旧案在雨季被重新翻开，节奏克制、留白充足，适合通勤时段一次看完。手机端建议开启锐化，夜戏细节更清楚。</p>
+            <div class="meta-row"><span class="star">★ 8.7</span><span>·</span><span>导演 刘知远</span><span>·</span><span>116 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label-save">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="治愈" data-title="海边的第七个夏天 治愈 陈书禾" data-text="海边的第七个夏天 治愈 陈书禾 海边小店">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="治愈系电影《海边的第七个夏天》剧照：阳光下的沙滩与海浪" loading="lazy" width="700" height="440">
+            <span class="tag">治愈</span>
+          </div>
+          <div class="movie-body">
+            <h3>海边的第七个夏天</h3>
+            <p>一间海边小店、七段来访者故事，画面明亮开阔，手机竖持横看都舒服。推荐开启高动态范围，海面高光不过曝。</p>
+            <div class="meta-row"><span class="star">★ 8.9</span><span>·</span><span>导演 陈书禾</span><span>·</span><span>104 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">241</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label-save">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="动作" data-title="逆流编队 动作 周砚舟" data-text="逆流编队 动作 周砚舟 救援队">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="动作电影《逆流编队》场景海报：夜间城市快速移动的镜头" loading="lazy" width="700" height="440">
+            <span class="tag">动作</span>
+          </div>
+          <div class="movie-body">
+            <h3>逆流编队</h3>
+            <p>一线救援队的七十二小时，调度、协作与临场判断被拍得干脆利落。动作场面切换快，建议在 5G 网络下使用流畅档播放。</p>
+            <div class="meta-row"><span class="star">★ 8.4</span><span>·</span><span>导演 周砚舟</span><span>·</span><span>128 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label-save">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="纪录" data-title="一城一影 纪录 孙知白" data-text="一城一影 纪录 孙知白 城市影像">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=70" alt="纪录片《一城一影》画面：城市街景与老式放映设备" loading="lazy" width="700" height="440">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="movie-body">
+            <h3>一城一影</h3>
+            <p>走访十二座城市的电影记忆，从放映厅到街角录像店。适合分段观看，手机端可开启章节跳转，随时停在感兴趣的段落。</p>
+            <div class="meta-row"><span class="star">★ 8.8</span><span>·</span><span>导演 孙知白</span><span>·</span><span>96 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">173</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label-save">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="动画" data-title="纸鸢少年 动画 何未央" data-text="纸鸢少年 动画 何未央 手绘">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="动画电影《纸鸢少年》画面：手绘风格的天空与纸鸢" loading="lazy" width="700" height="440">
+            <span class="tag">动画</span>
+          </div>
+          <div class="movie-body">
+            <h3>纸鸢少年</h3>
+            <p>手绘质感的成长故事，色彩层次丰富但不过分刺眼，小屏观感友好。建议关闭自动亮度，画面过渡更稳定。</p>
+            <div class="meta-row"><span class="star">★ 8.6</span><span>·</span><span>导演 何未央</span><span>·</span><span>99 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">208</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label-save">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="悬疑" data-title="零点频道 悬疑 郝明堂" data-text="零点频道 悬疑 郝明堂 深夜电台">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="悬疑电影《零点频道》画面：深夜灯光下的录音室与耳机" loading="lazy" width="700" height="440">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="movie-body">
+            <h3>零点频道</h3>
+            <p>深夜电台连线的连锁反应，声音线索比画面更抓人。佩戴耳机观看体验最佳，手机端记得关闭震动提示干扰。</p>
+            <div class="meta-row"><span class="star">★ 8.3</span><span>·</span><span>导演 郝明堂</span><span>·</span><span>108 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span class="like-count">84</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false"><span aria-hidden="true">☆</span><span class="label-save">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观影体验</span>
+        <h2>为什么在手机上也能认真看电影</h2>
+        <p>小屏不是妥协，而是一套独立的观看方式。手机看电影网从画面、声音、流量与节奏四个维度，整理了移动端观影的关键经验。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="f-ico">画</div>
+          <h3>画质与屏幕匹配</h3>
+          <p>多数手机屏幕在 6.1 至 6.8 英寸之间，物理分辨率足够，问题往往出在内容码率与片源比例。横屏全屏观看时，16:9 片源上下留黑最少；遇到 2.35:1 的宽银幕影片，适度放大裁切反而更沉浸，但要先确认字幕切换回全显视图，避免字幕被裁。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico">声</div>
+          <h3>声音环境决定沉浸感</h3>
+          <p>手机内置扬声器的低频天然有限。佩戴入耳式耳机后，对白清晰度与背景音乐层次都会明显改善。夜间观看时优先开启声道平衡，把对白增强打开，压低大动态音效，既保护听力，也避免打扰家人休息。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico">流</div>
+          <h3>流量与续航的平衡</h3>
+          <p>高清档位通常需要 3 至 5 Mbps 稳定带宽，标清档位 1 Mbps 左右即可。通勤场景提前缓存两到三集，飞行模式下连续播放更省电。手机发热多由高亮度与高码率叠加引起，适度降低亮度往往比反复切换清晰度更有效。</p>
+        </div>
+        <div class="feature">
+          <div class="f-ico">势</div>
+          <h3>碎片时间的观影节奏</h3>
+          <p>十分钟的午休适合单集情景剧或纪录片段，半小时通勤适合短篇剧情片，整段晚间时间留给叙事复杂、需要连贯注意力的长篇。手机看电影网在片单中标注了时长，方便按场景挑选，不必为看不完而焦虑。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="guide-layout">
+        <div class="article-box">
+          <h2>手机看电影网：移动端观影实操解析</h2>
+          <p>很多人以为用手机看电影就是点开即看，其实从设备状态到播放参数，每一步都会影响最终感受。下面这份解析面向日常使用场景，给出可以直接照做的建议。</p>
+
+          <h3>一、先调设备，再挑影片</h3>
+          <p>观看前先清理后台应用，释放内存；关闭自动旋转锁定，确认横屏方向；把屏幕亮度调到环境光匹配的水平，暗环境下亮度低于 40% 更护眼。开启勿扰模式可以避免通知横幅打断叙事，尤其是悬疑与剧情类影片，一次跳出的消息足以毁掉铺垫。</p>
+
+          <h3>二、清晰度不是越高越好</h3>
+          <p>清晰度档位的选择取决于网络与片源本身。老片修复作品使用超高码率并无明显提升，反而加重解码负担；而动作场面密集的作品，设置过低会出现明显的拖影与块状模糊。比较稳妥的做法是：室内 Wi-Fi 环境用高清档，移动网络环境用流畅档，下载缓存时按需选择。</p>
+          <ul>
+            <li>Wi-Fi 稳定环境：高清档，可开启画质增强锐化</li>
+            <li>移动网络：标准或流畅档，开启省流模式</li>
+            <li>充电状态：可放开播放，但注意避免高温叠加</li>
+            <li>离线缓存：优先下载完整音轨与字幕，避免二次加载</li>
+          </ul>
+
+          <h3>三、字幕与视野的关系</h3>
+          <p>在手机上，字幕字号过小会迫使视线频繁上下移动，影响画面吸收。建议把字幕放大到舒适程度，位置略微上移，避开手势条遮挡区域。宽银幕影片如果使用放大裁切，请切换为全显视图，保证字幕完整显示。外挂字幕的同步偏移可以手动调整，一次校准后多数段落都能保持对齐。</p>
+
+          <h3>四、长时间观看的姿势与间歇</h3>
+          <p>连续观看超过一小时，建议起身活动三到五分钟，缓解颈椎与手腕压力。使用手机支架或折叠保护套把设备架高，视线接近平视，能显著减少低头角度。夜间观看保持室内有一处低亮度背景光，降低屏幕与环境亮度反差，眼睛不易干涩。</p>
+
+          <h3>五、离线缓存的整理习惯</h3>
+          <p>移动端存储空间有限，定期清理已看完的缓存文件是必要的。按片单分组建立离线列表，通勤前核对一次下载状态，避免地铁进站后才发现未完成。看完的影片及时移除，既释放空间，也让下次缓存速度更稳定。</p>
+        </div>
+
+        <aside class="side-box" aria-label="观影小贴士">
+          <h3>掌上观影速查</h3>
+          <p>把这几条存进备忘录，出门前扫一眼就够用。</p>
+          <ul>
+            <li>电量低于 30% 时先充电再播放</li>
+            <li>5G 环境下动作片选流畅档更稳</li>
+            <li>悬疑片搭配耳机，关闭消息通知</li>
+            <li>宽银幕影片开全显视图看字幕</li>
+            <li>缓存完成后检查音频与字幕</li>
+            <li>每满一小时歇三分钟</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">上手流程</span>
+        <h2>四步完成一次舒适的移动观影</h2>
+        <p>从挑选到看完，一套固定流程能减少很多中途返工。以下四步适用于绝大多数手机端观看场景。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认环境与设备</h3>
+          <p>查看剩余电量、网络状态与后台负载，准备好耳机或支架，把屏幕亮度调到与环境匹配。</p>
+        </div>
+        <div class="step">
+          <h3>按场景挑片</h3>
+          <p>十分钟选短篇，半小时选剧情短片，整晚留给长篇。用片单里的时长标注做决定更快。</p>
+        </div>
+        <div class="step">
+          <h3>设置画质与字幕</h3>
+          <p>Wi-Fi 高清档、移动网络流畅档；字幕放大并上移，宽银幕切换全显视图保证完整。</p>
+        </div>
+        <div class="step">
+          <h3>收尾与整理</h3>
+          <p>看完清理缓存、记录片单评分，把未完成的部分加入离线列表，留给下一次通勤。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观影口碑</span>
+        <h2>来自移动端观众的真实使用感受</h2>
+        <p>片单与指南是否实用，取决于每天真正在用手机看电影的人。以下反馈来自长期使用移动端观看的用户。</p>
+      </div>
+      <div class="review-list">
+        <div class="review">
+          <p>“以前总觉得手机屏幕小看不进去，照着片单挑了《海边的第七个夏天》，横屏放大后观感很完整，字幕位置也调得舒服。通勤四十分钟刚好一段。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70" alt="用户 林晓 的头像" loading="lazy" width="36" height="36">
+            <span><b>林晓</b> · 通勤观影用户</span>
+          </div>
+        </div>
+        <div class="review">
+          <p>“最有用的是码率那段说明。之前在地铁上总卡，换成流畅档之后几乎不缓冲，画质也完全能接受。省下的流量比想象中多。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="用户 陈砚 的头像" loading="lazy" width="36" height="36">
+            <span><b>陈砚</b> · 地铁通勤用户</span>
+          </div>
+        </div>
+        <div class="review">
+          <p>“离线缓存的整理建议很实在。我把整套纪录片下好，飞行模式连看了三集，电量只掉了一点点。手机看电影网这页留着长期翻。”</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=70" alt="用户 苏禾 的头像" loading="lazy" width="36" height="36">
+            <span><b>苏禾</b> · 差旅观影用户</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head" style="margin-inline:auto;text-align:center">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于手机看电影网的疑问解答</h2>
+        <p>点击问题展开查看答案，未找到的内容可在页面底部反馈。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button class="qa-btn" type="button" aria-expanded="false">手机看电影时总是缓冲怎么办？</button>
+          <div class="qa-panel"><p>先判断是带宽问题还是设备问题。切换清晰度到流畅档，关闭其他正在占用网络的应用，再观察是否恢复。若仍然缓冲，检查是否处在信号弱的楼层或电梯附近；也可以提前离线缓存，避开在线加载。</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa-btn" type="button" aria-expanded="false">横屏观看时字幕被裁掉怎么处理？</button>
+          <div class="qa-panel"><p>把播放器的画面比例从“填充”改为“全显”，字幕即可完整显示。若字幕仍偏小，进入字幕设置调大字号并略微上移，避开底部手势条区域。</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa-btn" type="button" aria-expanded="false">长时间用手机看电影如何减少眼疲劳？</button>
+          <div class="qa-panel"><p>保持环境有一处低亮度背景光，屏幕亮度不要明显高于环境；每看一小时起身活动三到五分钟；夜间开启护眼与降低白点，避免在完全黑暗中长时间直视屏幕。</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa-btn" type="button" aria-expanded="false">离线缓存占用太多空间，怎么整理？</button>
+          <div class="qa-panel"><p>按片单分组建立缓存清单，看完及时清理。优先保留需要在通勤或旅行中观看的影片，其余在线观看即可。下载时选择与屏幕匹配的分辨率，避免无谓占用。</p></div>
+        </div>
+        <div class="qa">
+          <button class="qa-btn" type="button" aria-expanded="false">手机看电影，耳机有必要吗？</button>
+          <div class="qa-panel"><p>大多数影片有必要。手机扬声器对白与音效层次有限，耳机能明显提升对白清晰度与空间感。夜间观看请控制音量，或使用具备音量限制功能的耳机。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这份掌上观影清单收藏起来</h2>
+          <p>本期片单会随季度更新，操作指南也会补充新的设备与系统设置经验。收藏本页，下次换手机、换网络时不用重新找。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLink">复制页面链接</button>
+          <button class="btn btn-ghost" type="button" id="feedbackBtn">反馈问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-logo"><span aria-hidden="true">▶</span> 手机看电影网</div>
+        <p>手机看电影网专注于移动端观影场景，持续整理高口碑片单、画质与码率建议、离线缓存方法和设备使用经验，帮助每一位掌上观众把零碎时间看得更值。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#films">本期热门片单</a></li>
+          <li><a href="#features">观影体验解析</a></li>
+          <li><a href="#guide">移动端操作指南</a></li>
+          <li><a href="#steps">四步上手流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用专题</h4>
+        <ul>
+          <li><a href="#films">悬疑片单推荐</a></li>
+          <li><a href="#films">治愈系影片合辑</a></li>
+          <li><a href="#guide">字幕与画质设置</a></li>
+          <li><a href="#faq">缓冲问题排查</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#reviews">观众口碑反馈</a></li>
+          <li><a href="#faq">常见问题汇总</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 手机看电影网 · 掌上观影内容专栏</span>
+      <span>页面内容为移动端观影经验整理，观片请选择正规渠道。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal-inner">
+    <h3 id="fbTitle">问题反馈</h3>
+    <p>已记录你的反馈，关于手机看电影网的片单与指南建议会在后续更新中参考，感谢你的关注。</p>
+    <button class="btn btn-primary" type="button" id="fbClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('is-show');},2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#filmGrid .movie-card');
+  var tip=document.getElementById('filterTip');
+  var searchInput=document.getElementById('filmSearch');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.getAttribute('data-title')||'')+' '+(card.getAttribute('data-text')||'');
+      var matchTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchQ=(q==='')||text.toLowerCase().indexOf(q)>-1;
+      var ok=matchTag&&matchQ;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    if(shown===0){
+      tip.textContent='没有找到匹配的片单，请更换标签或搜索词再试一次。';
+    }else{
+      var label=currentFilter==='all'?'全部片单':'“'+currentFilter+'”标签片单';
+      tip.textContent='当前显示'+label+'，共 '+shown+' 部。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-on');});
+      chip.classList.add('is-on');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已按关键词筛选片单');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.like-count');
+      var num=parseInt(countEl.textContent,10);
+      var active=btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      countEl.textContent=active?num+1:num-1;
+      btn.querySelector('span[aria-hidden]').textContent=active?'♥':'♡';
+      if(active) showToast('已为这部影片点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      btn.querySelector('span[aria-hidden]').textContent=active?'★':'☆';
+      showToast(active?'已加入收藏片单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.qa').forEach(function(qa){
+    var btn=qa.querySelector('.qa-btn');
+    var panel=qa.querySelector('.qa-panel');
+    btn.addEventListener('click',function(){
+      var open=qa.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      panel.style.maxHeight=open?(panel.scrollHeight+20)+'px':'0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 反馈弹窗 */
+  var fbModal=document.getElementById('feedbackModal');
+  document.getElementById('feedbackBtn').addEventListener('click',function(){fbModal.classList.add('is-open');});
+  document.getElementById('fbClose').addEventListener('click',function(){fbModal.classList.remove('is-open');showToast('感谢反馈，已记录');});
+  fbModal.addEventListener('click',function(e){if(e.target===fbModal)fbModal.classList.remove('is-open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')fbModal.classList.remove('is-open');});
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('is-show');}else{toTop.classList.remove('is-show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 导航高亮 */
+  var navLinks=document.querySelectorAll('.main-nav a');
+  var sections=Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var current='top';
+    sections.forEach(function(s){if(s.offsetTop<=pos) current=s.id;});
+    navLinks.forEach(function(a){
+      var href=a.getAttribute('href');
+      a.classList.toggle('is-active',href==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
